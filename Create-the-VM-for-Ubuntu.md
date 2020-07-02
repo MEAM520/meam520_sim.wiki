@@ -21,7 +21,7 @@ Now you have installed VirtualBox and ISO for Linux. Next is to install Linux in
 
 
 <p align="center">
-   <img src="../img/vm1.png" width="80%" height="80%">
+   <img src="img/vm1.png" width="80%" height="80%">
 </p>
 
 
