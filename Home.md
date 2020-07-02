@@ -48,45 +48,27 @@ sudo apt install git ros-melodic-ros-control ros-melodic-ros-controllers
 ```
 
 
-## 1.4 Create the workspace
+## 1.4 Create the workspace and clone this repo
 
 
 ROS tutorial here: [Creating a workspace for catkin](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 
 ```
-mkdir lynx_ws/src
-cd lynx_ws/src
-git clone https://github.com/yuwei-wu/meam520_sim.git
-cd ..
-catkin_make
+$ mkdir -p ~/lynx_ws/src
+$ cd ~/lynx_ws/src
+$ git clone git clone https://github.com/yuwei-wu/meam520_sim.git
+$ cd ..
+$ catkin_make
 ```
 
-remember to source each time as: 
+remember to source every time you want to launch it in a new window as: 
 ```
 source devel/setup.bash
 ```
-or add path in .bashrc file
+or you can add the path in .bashrc file
 ```
-source /home/wyw/yuwei_ws/devel/setup.bash
+source ~/lynx_ws/devel/setup.bash
 ```
-
-## 1.5 Clone ths repo in the /src directory of your workspace
-
-in the terminal:
-
-```
-git clone https://github.com/yuwei-wu/Motion-Planning-for-Lynx.git
-
-```
-then:
-
-```
-cd ..
-catkin_make
-```
-
-
-
 
 
 # 2. Usage
@@ -98,6 +80,30 @@ roslaunch lynx_gazebo lynx_gazebo.launch
 
 
 
+
+## Usage
+
+1. for Lab0-Lab2, the model is with the gripper 
+
+run:
+
+```
+roslaunch al5d_gazebo al5d.launch
+```
+
+the robot model is with the gripper
+
+
+2. For Lab 3 
+
+the gripper is replaced by LIDAR, the arm model is changed 
+
+
+```
+roslaunch al5d_gazebo al5d_lidar.launch
+```
+
+then will launch the revised model
 
 
 
