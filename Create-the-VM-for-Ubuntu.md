@@ -111,4 +111,4 @@ When you open the virtual systems, you will find that the default resolution is 
 </p>
 
 
-If you would like to adjust the revolution, follow the guide here: [Adjust the Resolution](Adjust-the-screen-resolution.md) 
+If you would like to adjust the revolution, follow the guide here: [Adjust the Resolution](https://github.com/yuwei-wu/meam520_sim/wiki/Adjust-the-screen-resolution) 
