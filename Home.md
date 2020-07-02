@@ -74,16 +74,7 @@ source ~/lynx_ws/devel/setup.bash
 # 2. Usage
 
 
-```
-roslaunch lynx_gazebo lynx_gazebo.launch
-```
-
-
-
-
-## Usage
-
-1. for Lab0-Lab2, the model is with the gripper 
+## 2.1 For Lab0-Lab2, the model is with the gripper 
 
 run:
 
@@ -94,7 +85,7 @@ roslaunch al5d_gazebo al5d.launch
 the robot model is with the gripper
 
 
-2. For Lab 3 
+## 2.2 For Lab 3 
 
 the gripper is replaced by LIDAR, the arm model is changed 
 
