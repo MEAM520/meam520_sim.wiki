@@ -20,7 +20,7 @@ step one: download the ORACLE VM VirtualBox (there're provided some versions as 
 
 step two: choose one of the methods
 
-1. follow this guide to build from scratches : [Create the VM for Ubuntu](docs/guide/vm_setup.md)
+1. follow this guide to build from scratches : [Create the VM for Ubuntu](https://github.com/yuwei-wu/meam520_sim/wiki/Create-the-VM-for-Ubuntu)
 
 2. or directly download the Virtual Image
 
