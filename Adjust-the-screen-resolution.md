@@ -17,7 +17,7 @@
 2. back to the terminal, in the disk folder(in this case, is "/media/meam520/VBox_GAs_6.1.8"), run this:
 
 ```
-sudo sh VBboxLinuxAdditions.run
+sudo sh VBoxLinuxAdditions.run
 ```
 <p align="center">
    <img src="img/setscreen2.png" width="60%" height="60%">
