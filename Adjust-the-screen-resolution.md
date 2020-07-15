@@ -14,7 +14,7 @@
 
 
 
-2. back to the terminal, run this:
+2. back to the terminal, in the disk folder(in this case, is "/media/meam520/VBox_GAs_6.1.8"), run this:
 
 ```
 sudo sh VBboxLinuxAdditions.run
