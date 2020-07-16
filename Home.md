@@ -3,16 +3,16 @@
 This package is for the course MEAM lab virtualization.
 
 
-# 1. Installation
+# 1. Installation of VM and ROS
 
 systems requirements:
 - Ubuntu 16.04 and ROS Kinetics or Ubuntu 18.04 and ROS Melodic
 
 
-If it has all set up, skip to 1.4
+If it has all set up, skip to 2
 
 
-## 1.1 If you install ubuntu on VM:
+## 1.1 Set up the VM (if done, skip to 1.2)
 
 step one: download the ORACLE VM VirtualBox (there're provided some versions as Windows, OS, Linux)
 [download VM here](https://www.virtualbox.org/wiki/Downloads)    
@@ -48,16 +48,15 @@ sudo apt install git ros-melodic-ros-control ros-melodic-ros-controllers
 ```
 
 
-## 1.4 Create the workspace and clone this repo
+## 1.4 Create the workspace
 
 
 ROS tutorial here: [Creating a workspace for catkin](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 
+for example, as the workspace named lynx_ws: 
+
 ```
 $ mkdir -p ~/lynx_ws/src
-$ cd ~/lynx_ws/src
-$ git clone git clone https://github.com/yuwei-wu/meam520_sim.git
-$ cd ..
 $ catkin_make
 ```
 
@@ -69,36 +68,3 @@ or you can add the path in .bashrc file
 ```
 source ~/lynx_ws/devel/setup.bash
 ```
-
-
-# 2. Usage
-
-
-## 2.1 For Lab0-Lab2, the model is with the gripper 
-
-run:
-
-```
-roslaunch al5d_gazebo al5d.launch
-```
-
-the robot model is with the gripper
-
-
-## 2.2 For Lab 3 
-
-the gripper is replaced by LIDAR, the arm model is changed 
-
-
-```
-roslaunch al5d_gazebo al5d_lidar.launch
-```
-
-then will launch the revised model
-
-
-
-# Interact with Matlab
-
-
-[Tutorials here](https://www.mathworks.com/help/ros/ug/get-started-with-ros.html)
