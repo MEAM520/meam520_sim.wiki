@@ -52,6 +52,7 @@ for example, as the workspace named lynx_ws:
 
 ```
 $ mkdir -p ~/lynx_ws/src
+$ cd ~/lynx_ws/
 $ catkin_make
 ```
 
