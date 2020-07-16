@@ -1,15 +1,10 @@
-# Virtual Lab for MEAM 520 Fall
+# Set up
 
-This package is for the course MEAM lab virtualization.
-
-
-# 1. Installation of VM and ROS
+## 1. Installation of VM and ROS
 
 systems requirements:
 - Ubuntu 16.04 and ROS Kinetics or Ubuntu 18.04 and ROS Melodic
 
-
-If it has all set up, skip to 2
 
 
 ## 1.1 Set up the VM (if done, skip to 1.2)
