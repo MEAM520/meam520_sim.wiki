@@ -58,9 +58,10 @@ $ catkin_make
 
 remember to source every time you want to launch it in a new window as: 
 ```
-source devel/setup.bash
+$ source devel/setup.bash
 ```
-or you can add the path in .bashrc file
+or you can add sourcing to your .bashrc file
 ```
-source ~/lynx_ws/devel/setup.bash
+$ echo "source ~/lynx_ws/devel/setup.bash" >> ~/.bashrc
+$ source ~/.bashrc
 ```
