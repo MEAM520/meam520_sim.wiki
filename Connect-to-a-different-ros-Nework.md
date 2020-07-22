@@ -1,5 +1,5 @@
 You can run your Matlab code in your own operating systems(MAC or Win)(call YOUR_PC)   
-while running the ROS system in the virtual machine(call VM_PC). There are the guidance: 
+while running the ROS system in the virtual machine(call VM_PC).
 
 - refer to : https://www.mathworks.com/matlabcentral/answers/196911-use-matlab-robotics-system-toolbox-to-receive-ros-message
 
@@ -40,14 +40,14 @@ $ sudo gedit ~/.bashrc
 ```
 Add this in .bashrc file, save and then restart terminal
 ```
-  export ROS_MASTER_URI=http://VM_IP:11311
-  export ROS_IP=VM_IP
+export ROS_MASTER_URI=http://VM_IP:11311
+export ROS_IP=VM_IP
 ```
 
 In matlab, run these in the command line:     
 ```
-  setenv('ROS_MASTER_URI','http://VM_IP:11311')
-  setenv('ROS_IP','YOUR_PC_IP')
+setenv('ROS_MASTER_URI','http://VM_IP:11311')
+setenv('ROS_IP','YOUR_PC_IP')
 ```
 
 (remember to change VM_IP, YOUR_PC_IP to the IPs you get)   
