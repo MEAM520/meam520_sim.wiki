@@ -39,9 +39,10 @@ In the terminal, run:
 $ sudo gedit ~/.bashrc
 ```
 Add this in .bashrc file, save and then restart terminal
+```
   export ROS_MASTER_URI=http://VM_IP:11311
   export ROS_IP=VM_IP
-
+```
 
 In matlab, run these in the command line:     
 ```
