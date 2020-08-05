@@ -46,7 +46,7 @@ sudo apt install git ros-melodic-ros-control ros-melodic-ros-controllers
 ```
 
 
-## 2.3 Create the workspace
+### 2.3 Create the workspace
 
 
 ROS tutorial here: [Creating a workspace for catkin](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
