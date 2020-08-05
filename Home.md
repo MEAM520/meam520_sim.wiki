@@ -21,7 +21,7 @@ There're provided some versions as Windows, OS, Linux, [Download VM here](https:
 
 2. or directly download the Virtual Image
 
-The ROS has been install in the image, and you can skip the ROS set up.
+The ROS has been install in the image, and you can skip the ROS set up and git clone.
 
 
 ## 2. Set up the ROS
@@ -67,4 +67,13 @@ or you can add sourcing to your .bashrc file
 ```
 $ echo "source ~/lynx_ws/devel/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
+```
+
+
+## 3 clone this repo in the src of your workspace
+
+```
+$ git clone https://github.com/yuwei-wu/meam520_sim.git
+$ cd ..
+$ catkin_make
 ```
