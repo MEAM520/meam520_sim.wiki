@@ -10,8 +10,9 @@ systems requirements:
 (If you have done, or your computer have Ubuntu systems, skip it)    
 
 
-### step one: download the ORACLE VM VirtualBox (there're provided some versions as Windows, OS, Linux)
-[download VM here](https://www.virtualbox.org/wiki/Downloads)    
+### step one: download the ORACLE VM VirtualBox 
+
+There're provided some versions as Windows, OS, Linux,[download VM here](https://www.virtualbox.org/wiki/Downloads)    
 
 
 ### step two: choose one of the methods
