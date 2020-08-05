@@ -10,12 +10,12 @@ systems requirements:
 (If you have done, or your computer have Ubuntu systems, skip it)    
 
 
-### 1.1: download the ORACLE VM VirtualBox 
+### 1.1 Download the ORACLE VM VirtualBox 
 
 There're provided some versions as Windows, OS, Linux,[download VM here](https://www.virtualbox.org/wiki/Downloads)    
 
 
-### 1.2: choose one of the methods
+### 1.2 Choose one of the methods
 
 1. follow this guide to build from scratches : [Create the VM for Ubuntu](https://github.com/yuwei-wu/meam520_sim/wiki/Create-the-VM-for-Ubuntu)
 
